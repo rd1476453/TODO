@@ -1,0 +1,95 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f2f4f7;
+  padding: 20px;
+  margin: 0;
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.todo-container {
+  max-width: 700px;
+  margin: auto;
+}
+
+.add-section {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.add-section input, .add-section button {
+  padding: 10px;
+  font-size: 16px;
+}
+
+.add-section button {
+  background: #4caf50;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.add-section button:hover {
+  background: #45a049;
+}
+
+.section {
+  background: white;
+  padding: 15px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+}
+
+.section h2 {
+  margin-top: 0;
+  margin-bottom: 10px;
+  color: #555;
+}
+
+ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+li {
+  background: #fff;
+  padding: 10px;
+  border: 1px solid #ddd;
+  margin-bottom: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 5px;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: #888;
+}
+
+li button {
+  background: #e53935;
+  border: none;
+  padding: 6px 10px;
+  color: white;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+li button:hover {
+  background: #c62828;
+}
+
+.complete-btn {
+  background: #2196f3;
+  margin-right: 10px;
+}
+
+.complete-btn:hover {
+  background: #1976d2;
+}
